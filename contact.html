@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>CineLog | Contact</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <a href="index.html">Home</a>
+      <a href="search.html">Search & Rate</a>
+      <a href="diary.html">My Diary</a>
+      <a href="wishlist.html">Wishlist</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+
+    <main class="container">
+      <h1>Contact Us</h1>
+      <form
+        class="contact-form"
+        onsubmit="
+          event.preventDefault();
+          alert('Message Sent!');
+        "
+      >
+        <input type="text" placeholder="Name" required />
+        <input type="email" placeholder="Email" required />
+        <textarea placeholder="Feedback..."></textarea>
+        <button type="submit" class="cta-btn">Send Message</button>
+      </form>
+    </main>
+  </body>
+</html>

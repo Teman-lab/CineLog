@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>CineLog | Wishlist</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <a href="index.html">Home</a>
+      <a href="search.html">Search & Rate</a>
+      <a href="diary.html">My Diary</a>
+      <a href="wishlist.html" class="active">Wishlist</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <main class="container">
+      <h1>Movie Wishlist</h1>
+      <p>Your "Yet to Watch" list, stored locally.</p>
+      <div id="wishlistDisplay" class="diary-grid"></div>
+      <button onclick="clearData('wishlist')" class="clear-btn">
+        Clear Wishlist
+      </button>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>CineLog | My Diary</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <a href="index.html">Home</a>
+      <a href="search.html">Search & Rate</a>
+      <a href="diary.html" class="active">My Diary</a>
+      <a href="wishlist.html">Wishlist</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <main class="container">
+      <h1>My Personal Diary</h1>
+      <div id="diaryList" class="diary-grid"></div>
+      <button onclick="clearData('diary')" class="clear-btn">
+        Clear Diary
+      </button>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
